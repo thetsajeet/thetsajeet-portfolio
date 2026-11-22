@@ -5,6 +5,8 @@ import { MapPin } from 'lucide-react';
 import { sound } from '../utils/sound';
 
 export const AboutSection: React.FC = () => {
+  const [profileImage, setProfileImage] = React.useState(PORTFOLIO_DATA.profile.profileImage);
+
   return (
     <section id="about" className="w-full py-20 md:py-32 border-b border-neutral-200">
       <div className="max-w-[1340px] mx-auto px-6 md:px-12">
@@ -65,13 +67,15 @@ export const AboutSection: React.FC = () => {
             <div className="relative aspect-[4/5] rounded-3xl overflow-hidden bg-neutral-100 border border-neutral-200 shadow-md group">
               {/* Portrait of T S Ajeet */}
               <Image
-                src={PORTFOLIO_DATA.profile.profileImage || "/assets/aistudio/image_b4d68d89.png"}
+                src={profileImage}
                 alt="T S Ajeet — Senior Software Engineer"
                 fill
                 sizes="(max-width: 1024px) 100vw, 420px"
                 className="object-cover group-hover:scale-105 transition-all duration-700 ease-out"
                 priority={false}
                 referrerPolicy="no-referrer"
+                unoptimized
+                onError={() => setProfileImage("/assets/images/ajeet_ts_dp.jpeg")}
               />
 
               <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent opacity-90"></div>

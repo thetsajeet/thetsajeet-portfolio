@@ -14,7 +14,7 @@ test('userData.json contains exact personal identifiers for T S Ajeet', () => {
   assert.equal(userData.subtitle, 'Specializing in resilient backends, modular UI architectures, and Agentic AI.');
   assert.equal(userData.location, 'India');
   assert.equal(userData.resumeUrl, '/Ajeet_TS_Resume.pdf');
-  assert.equal(userData.profileImage, '/assets/aistudio/image_b4d68d89.png');
+  assert.equal(userData.profileImage, '/assets/images/ajeet_ts_dp_2.gif');
 });
 
 test('userData.json about copy reflects resume experience and current projects', () => {
