@@ -13,9 +13,9 @@ import { AwardsBand } from '../components/AwardsBand';
 import { ContactSection } from '../components/ContactSection';
 import { Footer } from '../components/Footer';
 import { TopLoader } from '../components/TopLoader';
-import { Droplets, ArrowUp } from 'lucide-react';
+import { Terminal, ArrowUp } from 'lucide-react';
 import { sound } from '../utils/sound';
-import { WaterGateIntro } from '../components/WaterGateIntro';
+import { MatrixRainIntro } from '../components/MatrixRainIntro';
 
 // Code-split heavy interactive modals and entry animations to optimize Lighthouse performance
 const MemoryGameModal = dynamic(
@@ -96,9 +96,9 @@ export function HomePageClient({ initialHasEntered }: { initialHasEntered: boole
       {/* Top Hairline Progress Indicator for Page & Section Navigation */}
       <TopLoader isLoading={isNavigating} />
 
-      {/* Water Gate Interactive Intro */}
+      {/* Matrix Rain Interactive Intro */}
       {!hasEntered && (
-        <WaterGateIntro onEnter={() => {
+        <MatrixRainIntro onEnter={() => {
           triggerNavigation();
           setHasEntered(true);
         }} />
@@ -121,17 +121,17 @@ export function HomePageClient({ initialHasEntered }: { initialHasEntered: boole
         </div>
       </aside>
 
-      {/* Water Ripple Trigger Button (Floating re-trigger) */}
+      {/* Matrix Rain Trigger Button (Floating re-trigger) */}
       <button
         onClick={() => {
-          sound.bubble();
+          sound.tick();
           setHasEntered(false);
         }}
         className="fixed bottom-6 left-6 z-30 hidden md:flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/80 hover:bg-white text-neutral-600 hover:text-black border border-neutral-200/80 shadow-md backdrop-blur-md text-xs font-mono transition-all hover:scale-105 cursor-pointer"
-        title="Experience the shallow water entrance again"
+        title="Replay the matrix rain entrance"
       >
-        <Droplets className="w-3.5 h-3.5 text-indigo-500" />
-        <span>Water Surface</span>
+        <Terminal className="w-3.5 h-3.5 text-neutral-700" />
+        <span>Matrix Rain</span>
       </button>
 
       {/* Persistent Back to Top Floating Button with Tooltip */}
