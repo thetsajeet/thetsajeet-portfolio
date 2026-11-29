@@ -149,7 +149,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenGame, onNavigate }) => {
                     onClick={handleLinkClick}
                     className="hover:text-black transition-colors"
                   >
-                    Water Surface
+                    Matrix Rain
                   </a>
                 </li>
               </ul>
