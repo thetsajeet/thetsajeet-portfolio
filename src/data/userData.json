@@ -259,9 +259,9 @@
       "company": "Citi",
       "role": "Senior Software Engineer (C11)",
       "project": "Agentic AI & Enterprise Platforms",
-      "period": "July 2022 — Present",
+      "period": "August 2023 — Present",
       "location": "Pune, India",
-      "focus": ["Python", "Google ADK", "MCP", "Spring Boot", "React", "Machine Learning"],
+      "focus": ["Python", "Google ADK", "MCP", "Spring Boot", "React", "Angular", "RAG", "Postgres"],
       "highlights": [
         "Built Arthur, an agentic AI risk-triage system that uses tools to gather context and support review workflows for New Activity Managers.",
         "Designed and deployed an MCP server for secure, standardized data access and easier tool integration across internal AI applications.",
@@ -278,13 +278,13 @@
       "focus": ["Jenkins", "Docker", "CI/CD", "Build Automation"],
       "highlights": [
         "Built an automated CI/CD build and deployment pipeline using Jenkins and Docker containers.",
-        "Automated manual build and deployment steps to make release cycles more efficient."
+        "Automated manual build and deployment steps to make release cycles more efficient.",
       ]
     },
     {
       "company": "Finllect",
       "role": "Software Development Engineer Intern",
-      "project": "Financial Tracking API",
+      "project": "Finance Tracker Module",
       "period": "January 2022 — April 2022",
       "location": "Dubai, UAE · Remote",
       "focus": ["Node.js", "Express", "MongoDB", "REST APIs"],
