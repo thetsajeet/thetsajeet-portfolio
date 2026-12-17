@@ -123,12 +123,16 @@ const jsonLdGraph = {
       },
       award: [
         'Gold Award — Citi India Hackathon 2024',
+        'Best Process Improvement Recommendation — Citi 2024',
         'Bronze Award — Leadership Excellence Citi 2023'
       ],
       knowsAbout: [
         'Agentic AI',
         'Autonomous LLM Agents',
         'Retrieval-Augmented Generation (RAG)',
+        'Model Context Protocol (MCP)',
+        'Google ADK',
+        'LangGraph',
         'Distributed Systems Architecture',
         'Modular UI Architecture',
         'Spring Boot',

@@ -12,7 +12,7 @@ test('userData.json contains exact personal identifiers for T S Ajeet', () => {
   assert.equal(userData.role, 'Senior Software Engineer');
   assert.equal(userData.headline, 'I engineer high-scale distributed systems and intelligent software.');
   assert.equal(userData.subtitle, 'Specializing in resilient backends, modular UI architectures, and Agentic AI.');
-  assert.equal(userData.location, 'India');
+  assert.equal(userData.location, 'Pune, India');
   assert.equal(userData.resumeUrl, '/Ajeet_TS_Resume.pdf');
   assert.equal(userData.profileImage, '/assets/images/ajeet_ts_dp_2.gif');
 });
