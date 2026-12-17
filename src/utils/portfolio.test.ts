@@ -12,7 +12,7 @@ test('userData.json contains exact personal identifiers for T S Ajeet', () => {
   assert.equal(userData.role, 'Senior Software Engineer');
   assert.equal(userData.headline, 'I engineer high-scale distributed systems and intelligent software.');
   assert.equal(userData.subtitle, 'Specializing in resilient backends, modular UI architectures, and Agentic AI.');
-  assert.equal(userData.location, 'India');
+  assert.equal(userData.location, 'Pune, India');
   assert.equal(userData.resumeUrl, '/Ajeet_TS_Resume.pdf');
   assert.equal(userData.profileImage, '/assets/images/ajeet_ts_dp_2.gif');
 });
@@ -21,10 +21,12 @@ test('userData.json about copy reflects resume experience and current projects',
   assert.ok(userData.aboutBio.includes('Senior Software Engineer at Citi'));
   assert.ok(userData.aboutBio.includes('agentic AI systems'));
   assert.ok(!userData.aboutBio.includes('Thinker | Tinkerer | Technologist'));
-  assert.ok(userData.aboutParagraphs.length >= 3);
+  assert.ok(userData.aboutBio.includes('Devin'));
+  assert.ok(userData.aboutBio.includes('Claude'));
+  assert.ok(userData.aboutParagraphs.length >= 1);
   assert.ok(userData.aboutParagraphs.some(p => p.includes('Citi')));
-  assert.ok(userData.aboutParagraphs.some(p => p.includes('Shadow')));
-  assert.ok(userData.aboutParagraphs.some(p => p.includes('no forever stack')));
+  assert.ok(!userData.aboutParagraphs.some(p => p.includes('Outside of work')));
+  assert.ok(!userData.aboutParagraphs.some(p => p.includes('no forever stack')));
 });
 
 test('userData.json social and contact links are fully defined with authentic profiles', () => {
@@ -78,7 +80,7 @@ test('userData.json projects collection includes Shadow and excludes removed sho
   assert.ok(userData.projects.length >= 6);
   const ids = userData.projects.map(p => p.id);
   assert.deepEqual(PORTFOLIO_DATA.genAIProjects.slice(0, 7).map(p => p.id), [
-    'review-pulse',
+    'cubecca',
     'shadow',
     'smart-ai',
     'webcrawler-cli',
@@ -93,7 +95,8 @@ test('userData.json projects collection includes Shadow and excludes removed sho
   assert.ok(ids.includes('ngx-placeholder'));
   assert.ok(ids.includes('webcrawler-cli'));
   assert.ok(ids.includes('finllect-gateway'));
-  assert.ok(ids.includes('review-pulse'));
+  assert.ok(ids.includes('cubecca'));
+  assert.ok(!ids.includes('review-pulse'));
 
   for (const proj of userData.projects) {
     assert.ok(proj.title.length > 0);
@@ -103,10 +106,10 @@ test('userData.json projects collection includes Shadow and excludes removed sho
   }
 });
 
-test('Review Pulse is listed with its repository and prototype limitations', () => {
-  const project = PORTFOLIO_DATA.genAIProjects.find(item => item.id === 'review-pulse');
+test('Cubecca is listed with its live site and prototype limitations', () => {
+  const project = PORTFOLIO_DATA.genAIProjects.find(item => item.id === 'cubecca');
   assert.ok(project);
-  assert.equal(project.github, 'https://github.com/thetsajeet/review-pulse-next');
+  assert.equal(project.live, 'https://cubecca.com');
   assert.ok(project.summary.includes('mock data'));
   assert.ok(project.summary.includes('does not connect to or publish on Google Business Profile'));
 });
