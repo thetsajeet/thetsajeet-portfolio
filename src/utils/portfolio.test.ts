@@ -78,7 +78,7 @@ test('userData.json projects collection includes Shadow and excludes removed sho
   assert.ok(userData.projects.length >= 6);
   const ids = userData.projects.map(p => p.id);
   assert.deepEqual(PORTFOLIO_DATA.genAIProjects.slice(0, 7).map(p => p.id), [
-    'review-pulse',
+    'cubecca',
     'shadow',
     'smart-ai',
     'webcrawler-cli',
@@ -93,7 +93,8 @@ test('userData.json projects collection includes Shadow and excludes removed sho
   assert.ok(ids.includes('ngx-placeholder'));
   assert.ok(ids.includes('webcrawler-cli'));
   assert.ok(ids.includes('finllect-gateway'));
-  assert.ok(ids.includes('review-pulse'));
+  assert.ok(ids.includes('cubecca'));
+  assert.ok(!ids.includes('review-pulse'));
 
   for (const proj of userData.projects) {
     assert.ok(proj.title.length > 0);
@@ -103,10 +104,10 @@ test('userData.json projects collection includes Shadow and excludes removed sho
   }
 });
 
-test('Review Pulse is listed with its repository and prototype limitations', () => {
-  const project = PORTFOLIO_DATA.genAIProjects.find(item => item.id === 'review-pulse');
+test('Cubecca is listed with its live site and prototype limitations', () => {
+  const project = PORTFOLIO_DATA.genAIProjects.find(item => item.id === 'cubecca');
   assert.ok(project);
-  assert.equal(project.github, 'https://github.com/thetsajeet/review-pulse-next');
+  assert.equal(project.live, 'https://cubecca.vercel.app');
   assert.ok(project.summary.includes('mock data'));
   assert.ok(project.summary.includes('does not connect to or publish on Google Business Profile'));
 });

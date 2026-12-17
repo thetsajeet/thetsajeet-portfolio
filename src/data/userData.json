@@ -245,19 +245,20 @@
       "live": "https://finllect.ae/"
     },
     {
-      "id": "review-pulse",
-      "title": "Review Pulse",
-      "tag": "AI Review Triage",
-      "summary": "Human-in-the-loop review triage prototype that uses LangGraph and Gemini to analyze seeded reviews and draft replies. It uses mock data and does not connect to or publish on Google Business Profile.",
-      "storyHeading": "AI-assisted replies, with the owner in control",
+      "id": "cubecca",
+      "title": "Cubecca",
+      "tag": "AI Review Reply Agent",
+      "summary": "Human-in-the-loop prototype that uses a LangGraph and Gemini agent to analyze customer reviews and draft replies for business owners to approve, reject, or refine. It uses mock data and does not connect to or publish on Google Business Profile.",
+      "storyHeading": "Thoughtful replies, with the owner in control",
       "storyBody": [
-        "Review Pulse helps local business owners triage incoming reviews with AI-generated reply drafts they can refine, approve, or reject.",
-        "The prototype uses a LangGraph and Gemini workflow, with a Next.js and React interface and a REST API for review and draft actions.",
-        "It currently runs on seeded mock reviews with in-memory data. Approvals and rejections are demo decisions only; Google Business Profile integration and publishing are not implemented."
+        "Cubecca helps local business owners respond to Google reviews faster: its AI agent prepares a draft in the business's tone, and the owner reviews it before anything is sent.",
+        "A LangGraph workflow analyzes each review, generates a reply with Gemini, validates it, and saves a versioned draft. Owner feedback refines the draft, and every analysis, draft, and decision is recorded on the review's timeline.",
+        "Built with Next.js, React, TypeScript, Tailwind CSS, and Motion, with a review inbox and a REST API for draft, refine, approve, and reject actions.",
+        "The prototype runs on seeded mock reviews with in-memory storage. Approvals and rejections are demo decisions only; Google Business Profile integration and publishing are not implemented yet."
       ],
       "gradient": "from-sky-600 to-indigo-700",
       "demoType": "sorter",
-      "github": "https://github.com/thetsajeet/review-pulse-next"
+      "live": "https://cubecca.vercel.app"
     }
   ],
   "workExperience": [
