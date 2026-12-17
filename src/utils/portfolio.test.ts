@@ -21,9 +21,11 @@ test('userData.json about copy reflects resume experience and current projects',
   assert.ok(userData.aboutBio.includes('Senior Software Engineer at Citi'));
   assert.ok(userData.aboutBio.includes('agentic AI systems'));
   assert.ok(!userData.aboutBio.includes('Thinker | Tinkerer | Technologist'));
-  assert.ok(userData.aboutParagraphs.length >= 3);
+  assert.ok(userData.aboutBio.includes('Devin'));
+  assert.ok(userData.aboutBio.includes('Claude'));
+  assert.ok(userData.aboutParagraphs.length >= 2);
   assert.ok(userData.aboutParagraphs.some(p => p.includes('Citi')));
-  assert.ok(userData.aboutParagraphs.some(p => p.includes('Shadow')));
+  assert.ok(!userData.aboutParagraphs.some(p => p.includes('Outside of work')));
   assert.ok(userData.aboutParagraphs.some(p => p.includes('no forever stack')));
 });
 

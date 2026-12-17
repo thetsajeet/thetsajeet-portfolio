@@ -9,10 +9,9 @@
   "tagline": "SENIOR SOFTWARE ENGINEER + AGENTIC AI · FULLSTACK + INDIA / REMOTE",
   "headline": "I engineer high-scale distributed systems and intelligent software.",
   "subheadline": "Specializing in resilient backends, modular UI architectures, and Agentic AI.",
-  "aboutBio": "I'm a Senior Software Engineer at Citi, where I build production-grade applications and agentic AI systems. I drive the end-to-end SDLC with Devin, from design and development to testing and remediation, and regularly communicate technical problems and solutions to senior tech leaders and stakeholders.",
+  "aboutBio": "I'm a Senior Software Engineer at Citi, where I build production-grade applications and agentic AI systems. I drive the end-to-end SDLC with AI coding agents like Devin and Claude, from design and development to testing and remediation, and regularly communicate technical problems and solutions to senior tech leaders and stakeholders.",
   "aboutParagraphs": [
     "At Citi, I built Arthur, an agentic risk-triage system, and a Model Context Protocol server that gives internal AI applications secure access to enterprise data and tools. I have also built a configuration-driven ML prediction framework and the Policies Portal, and helped teams adopt AI-first development.",
-    "Outside of work, I'm building Shadow, an AI-powered platform for source-linked GitHub repository documentation, code Q&A, Mermaid diagrams, and incremental sync. I also built a Questionnaire Aware Agent that uses RAG and MCP to analyze complex questionnaires and supporting documents. These projects bring together product-focused web development and applied AI.",
     "I have a few go-to tools, but no forever stack. Give me a problem and the docs, and I'm happy to explore until I find the right tools for the job."
   ],
   "location": "Pune, India",
