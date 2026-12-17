@@ -109,7 +109,7 @@ test('userData.json projects collection includes Shadow and excludes removed sho
 test('Cubecca is listed with its live site and prototype limitations', () => {
   const project = PORTFOLIO_DATA.genAIProjects.find(item => item.id === 'cubecca');
   assert.ok(project);
-  assert.equal(project.live, 'https://cubecca.vercel.app');
+  assert.equal(project.live, 'https://cubecca.com');
   assert.ok(project.summary.includes('mock data'));
   assert.ok(project.summary.includes('does not connect to or publish on Google Business Profile'));
 });
