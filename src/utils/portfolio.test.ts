@@ -23,10 +23,10 @@ test('userData.json about copy reflects resume experience and current projects',
   assert.ok(!userData.aboutBio.includes('Thinker | Tinkerer | Technologist'));
   assert.ok(userData.aboutBio.includes('Devin'));
   assert.ok(userData.aboutBio.includes('Claude'));
-  assert.ok(userData.aboutParagraphs.length >= 2);
+  assert.ok(userData.aboutParagraphs.length >= 1);
   assert.ok(userData.aboutParagraphs.some(p => p.includes('Citi')));
   assert.ok(!userData.aboutParagraphs.some(p => p.includes('Outside of work')));
-  assert.ok(userData.aboutParagraphs.some(p => p.includes('no forever stack')));
+  assert.ok(!userData.aboutParagraphs.some(p => p.includes('no forever stack')));
 });
 
 test('userData.json social and contact links are fully defined with authentic profiles', () => {
